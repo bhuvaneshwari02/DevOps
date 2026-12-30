@@ -7,4 +7,4 @@ title: 30-Day DevOps Study & Portfolio Log
 
 | Day | Topic | Status | Notes |
 | --- | --- | :---: | --- |
-| **Day 01** | GitHub Pages Setup & Linux Core Commands | [ ] | [day-01-linux.md](week-01/day-01-linux.md) |
+| **Day 01** | GitHub Pages Setup & Linux Core Commands | [1] | [day-01-linux.md](week-01/day-01-linux.md) |
