@@ -1,9 +1,9 @@
 ---
 layout: default
-title: 30-Day DevOps Study & Portfolio Log
+title: DevOps Study & Portfolio Log
 ---
-
-# 30-Day DevOps Job Readiness & Interview Prep
+1 - represents completed and 0 - represents not done
+# DevOps Job Readiness & Interview Prep
 
 | Day | Topic | Status | Notes |
 | --- | --- | :---: | --- |
