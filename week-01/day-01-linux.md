@@ -12,3 +12,9 @@
 - `cd <dir>` - change directory.
 - `mkdir -p <path>` - create nested directories.
 - `cat <file>` - view file contents. 
+
+## Extended `sed` Practice
+- **Ranges & selective print:** `sed -n '2,4p'`, range match `/db-timeout/,/retry-success/p`, `1d`, `$p`.
+- **Line deletion:** Filtered `INFO`, blank/whitespace lines (`/^[[:space:]]*$/d`), and comments (`/^[[:space:]]*#/d`).
+- **Replacements & delimiters:** Case-insensitive `gI`, token redaction with backreferences (`-E`), field swap, and `|` delimiter for paths.
+- **Insert/append & backup:** Header/footer (`1i`, `$a`), chained `-e` edits, and safe in-place edit with backup (`-i.bak`).
